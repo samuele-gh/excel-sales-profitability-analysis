@@ -26,24 +26,6 @@ The analysis covers:
 - Customers classified as **Medium, Medium-High, or High Risk** represented approximately **13.7% of customers**, but contributed only **1.6% of total profit**.
 - Quarterly sales increased from **$335,780 in Q1 2011** to **$1,481,189 in Q4 2014**. Monthly sales had a coefficient of variation of approximately **43%**.
 
-## Analysis Preview
-
-### Sales Performance Analysis
-![Sales Performance](screenshots/sales_analysis.png)
-
-### Discount Impact Analysis
-![Discount Impact](screenshots/discount_impact.png)
-
-### Customer Profitability
-![Top 15 Most Profitable Customers](screenshots/customer_profitability.png)
-
-### Customer Churn Risk Analysis
-![Customer Risk Segmentation](screenshots/churn_risk.png)
-
-### Sales Trends & Seasonality
-![Sales Trends](screenshots/quarterly_sales_trend.png)
-![Sales Trends](screenshots/seasonality.png)
-
 ## How to Explore
 
 Download the Excel workbook from this repository and open it in **Microsoft Excel desktop** for full PivotTable, PivotChart, and filter functionality.
